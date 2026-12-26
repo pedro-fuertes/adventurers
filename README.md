@@ -2,7 +2,7 @@
 
 ### Autonomous Agents and Intelligent Pathfinding
 
-Adventurers is an academic AI project developed during the second semester of the 2024/2025 academic year at the University of Granada (UGR), as part of the Artificial Intelligence course. It explores how two autonomous agents navigate a grid-based environment with different terrain types, elevations and movement constraints.
+Adventurers is an academic project developed during the second semester of the 2024/2025 academic year at the University of Granada (UGR), as part of the Artificial Intelligence course. It explores how two autonomous agents navigate a grid-based environment with different terrain types, elevations and movement constraints.
 
 ## My contributions
 
