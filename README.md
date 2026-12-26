@@ -21,4 +21,18 @@ Adventurers is an academic AI project developed during the second semester of th
 
 The project was developed using Belkan, the simulation framework supplied by the Department of Computer Science and Artificial Intelligence at UGR. The university provided the engine, graphical interface, sensors, actions, maps, assets and teaching examples. My work focused on the agent behaviours and search strategies, building on those examples.
 
-The Belkan framework is not distributed with this edition. This portfolio overview documents the academic work and is not a standalone executable project.
+The Belkan framework is not distributed with this edition. This portfolio overview documents the academic work and is not a standalone executable project. The source files contain selected excerpts of my contributions.
+
+## Simulation screenshots
+
+![Reactive exploration and terrain mapping.](screenshots/reactive-terrain-exploration.png)
+
+Reactive exploration and terrain mapping.
+
+![A* pathfinding.](screenshots/assistant-astar-pathfinding.png)
+
+A* pathfinding.
+
+![Dijkstra pathfinding.](screenshots/rescuer-dijkstra-pathfinding.png)
+
+Dijkstra pathfinding.
