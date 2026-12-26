@@ -2,7 +2,7 @@
 // The UGR supplied the Belkan framework and instructional examples.
 // These excerpts depend on the framework and omitted teaching-derived code.
 
-// A* node and priority ordering (original lines 25-34).
+// A* node and priority ordering.
 struct NodoAEstrella {
   EstadoA estado;
   list<Action> plan;
@@ -14,7 +14,7 @@ struct NodoAEstrella {
   }
 };
 
-// Agent-specific state members (original lines 58-76).
+// Agent-specific state members.
   Action last_action = IDLE;
   bool tiene_zapatillas = false;
   int giro45Izq = 0;

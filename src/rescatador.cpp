@@ -2,7 +2,7 @@
 // The UGR supplied the Belkan framework and instructional examples.
 // These excerpts depend on the framework and omitted teaching-derived code.
 
-// Energy cost model (original lines 456-539).
+// Energy cost model.
 int calculoCosteR(const EstadoR &origen, const EstadoR &destino,
                         const vector<vector<unsigned char>> &terreno,
                         const vector<vector<unsigned char>> &altura,
@@ -88,7 +88,7 @@ int calculoCosteR(const EstadoR &origen, const EstadoR &destino,
     return coste;
 }
 
-// Dijkstra search (original lines 541-618).
+// Dijkstra search.
 list<Action> ComportamientoRescatador::Dijkstra(const EstadoR &inicio, const EstadoR &final,
     const vector<vector<unsigned char>> &terreno,
     const vector<vector<unsigned char>> &altura)
@@ -168,7 +168,7 @@ list<Action> ComportamientoRescatador::Dijkstra(const EstadoR &inicio, const Est
     return path;
 }
 
-// Level 1 exploration and visit-count strategy (original lines 926-985).
+// Level 1 exploration and visit-count strategy.
 	// Count observations of nearby cells to prefer less explored areas.
 	if (!visitado_inicializado) {
 		int nf = mapaResultado.size();

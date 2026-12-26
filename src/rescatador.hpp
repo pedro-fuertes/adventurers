@@ -2,7 +2,7 @@
 // The UGR supplied the Belkan framework and instructional examples.
 // These excerpts depend on the framework and omitted teaching-derived code.
 
-// Dijkstra node and ordering predicates (original lines 19-38).
+// Dijkstra node and ordering predicates.
 struct NodoR{
   EstadoR estado;
   list<Action> secuencia;
@@ -24,7 +24,7 @@ struct ComparadorEstado {
 }
 };
 
-// Agent-specific state members (original lines 63-79).
+// Agent-specific state members.
   Action last_action = IDLE;
   bool tiene_zapatillas = false;
   int giro45Izq = 0;

@@ -2,7 +2,7 @@
 // The UGR supplied the Belkan framework and instructional examples.
 // These excerpts depend on the framework and omitted teaching-derived code.
 
-// Energy cost model (original lines 359-415).
+// Energy cost model.
 int calculoCosteA(const EstadoA &origen, const EstadoA &destino,
 	const vector<vector<unsigned char>> &terreno,
 	const vector<vector<unsigned char>> &altura,
@@ -61,7 +61,7 @@ int calculoCosteA(const EstadoA &origen, const EstadoA &destino,
 	return coste;
 }
 
-// A* search (original lines 417-509).
+// A* search.
 list<Action> AlgoritmoAestrella(const EstadoA &inicio, const EstadoA &final,
 	const vector<vector<unsigned char>> &terreno,
 	const vector<vector<unsigned char>> &altura)
@@ -156,7 +156,7 @@ list<Action> AlgoritmoAestrella(const EstadoA &inicio, const EstadoA &final,
     return {};
 }
 
-// Level 1 exploration and visit-count strategy (original lines 863-924).
+// Level 1 exploration and visit-count strategy.
 	// Count observations of nearby cells to prefer less explored areas.
 	if (!visitado_inicializado) {
 		int nf = mapaResultado.size();
@@ -220,7 +220,7 @@ list<Action> AlgoritmoAestrella(const EstadoA &inicio, const EstadoA &final,
         }
     }
 
-// Level 2 assistant coordination (original lines 1266-1293).
+// Level 2 assistant coordination.
 Action ComportamientoAuxiliar::ComportamientoAuxiliarNivel_2(Sensores sensores)
 {
 	Action accion=IDLE;
